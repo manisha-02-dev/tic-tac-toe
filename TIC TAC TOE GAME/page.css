@@ -1,0 +1,283 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #31572C;
+    text-align: center; 
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    background: linear-gradient(145deg, #7fa387, #6b8f73);
+    font-size: 8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 6px 6px 12px #2e462f,
+                -6px -6px 12px #0b140f;
+}
+
+.box:hover {
+    transform: scale(1.1);
+    box-shadow: inset 4px 4px 8px #2e462f,
+}
+
+/* When clicked */
+.box:active {
+    transform: scale(0.95);
+    box-shadow: inset 3px 3px 6px #2e462f,
+                inset -3px -3px 6px #707e4b;
+}
+
+#reset-btn{
+        background: linear-gradient(145deg, #7fa387, #6b8f73);
+        color: #3c3535;
+        border: none;
+        padding: 12px 30px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        border-radius: 12px;
+        cursor: pointer;
+        box-shadow: 6px 6px 12px #2e462f,
+                    -6px -6px 12px #171e19;
+        transition: all 0.2s ease-in-out;
+    }
+    
+    /* Hover effect */
+    #reset-btn:hover {
+        transform: scale(1.05);
+        box-shadow: inset 4px 4px 8px #2e462f,
+    }
+    
+    /* Active click effect */
+    #reset-btn:active {
+        transform: scale(0.95);
+        box-shadow: inset 3px 3px 6px #2e462f,
+                    inset -3px -3px 6px #97c0a5;
+    }
+    
+
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+    border: none;
+    background-color: #7d9879;
+    color: aliceblue;
+    background-color: #191913;
+}
+
+#msg{
+    color: #ffffc7;
+    font-size: 8vmin;
+}
+
+.msg-container{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide{
+    display: none;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif; /* Modern clean font */
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #919972;
+    margin-top: 80px;
+    /* 3D text shadow effect */
+    text-shadow: 3px 3px 6px #2e462f,
+                 -2px -2px 6px #2b332d;
+    
+    /* Smooth animation on hover */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect: glowing text */
+h1:hover {
+    color: #9fa58e;
+    text-shadow: 0 0 10px #322f2f, 
+                 0 0 20px #4e725c, 
+                 0 0 30px #202320;
+    transform: scale(1.05);
+}
+
+
+.game-draw{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem; 
+}
+  
+  /* For phones (<= 480px) */
+  @media (max-width: 480px) {
+  .container{
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 50vmin;
+    width: 70vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    background: linear-gradient(145deg, #7fa387, #6b8f73);
+    font-size: 2rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 6px 6px 12px #2e462f,
+                -6px -6px 12px #0b140f;
+}
+
+.box:hover {
+    transform: scale(1.1);
+    box-shadow: inset 4px 4px 8px #2e462f,
+}
+
+/* When clicked */
+.box:active {
+    transform: scale(0.95);
+    box-shadow: inset 3px 3px 6px #2e462f,
+                inset -3px -3px 6px #707e4b;
+}
+
+#reset-btn{
+        background: linear-gradient(145deg, #7fa387, #6b8f73);
+        color: #3c3535;
+        border: none;
+        padding: 12px 30px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        border-radius: 12px;
+        cursor: pointer;
+        box-shadow: 6px 6px 12px #2e462f,
+                    -6px -6px 12px #171e19;
+        transition: all 0.2s ease-in-out;
+    }
+    
+    /* Hover effect */
+    #reset-btn:hover {
+        transform: scale(1.05);
+        box-shadow: inset 4px 4px 8px #2e462f,
+    }
+    
+    /* Active click effect */
+    #reset-btn:active {
+        transform: scale(0.95);
+        box-shadow: inset 3px 3px 6px #2e462f,
+                    inset -3px -3px 6px #97c0a5;
+    }
+    
+
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+    border: none;
+    background-color: #7d9879;
+    color: aliceblue;
+    background-color: #191913;
+}
+
+#msg{
+    color: #ffffc7;
+    font-size: 5vmin;
+    margin-top: 200px;
+}
+
+.msg-container{
+    height: 200vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide{
+    display: none;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif; /* Modern clean font */
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #919972;
+    margin-top: 80px;
+    /* 3D text shadow effect */
+    text-shadow: 3px 3px 6px #2e462f,
+                 -2px -2px 6px #2b332d;
+    
+    /* Smooth animation on hover */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect: glowing text */
+h1:hover {
+    color: #9fa58e;
+    text-shadow: 0 0 10px #322f2f, 
+                 0 0 20px #4e725c, 
+                 0 0 30px #202320;
+    transform: scale(1.05);
+}
+
+
+.game-draw{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem; 
+}
+  }
